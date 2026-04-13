@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upload Image to PC</title>
+    <style>
+        body { font-family: sans-serif; text-align: center; padding: 50px 20px; background-color: #f4f4f9; }
+        .upload-box { background: white; padding: 30px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+        input[type="file"] { margin: 20px 0; }
+        #status { font-weight: bold; margin-top: 15px; color: #333; }
+    </style>
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-database.js"></script>
+</head>
+<body>
+
+    <div class="upload-box">
+        <h2>📷 PC එකට ෆොටෝ එක දාන්න</h2>
+        <p>පහළින් ෆොටෝ එක තෝරන්න</p>
+        
+        <input type="file" id="fileInput" accept="image/*">
+        <div id="status"></div>
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
